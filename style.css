@@ -1,0 +1,133 @@
+html {
+    height: 100%;
+}
+
+body{
+    font-family: sans-serif;
+    margin: 0;
+    height: 100%;
+    padding: 0;
+}
+
+.body-home {
+    background-image: url('Images/background-home.jpg');
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.body-meals{
+    background-image: url('Images/background.jpg');
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/*########## HOME PAGE ##########*/
+
+#home-logo-text{
+    width: auto;
+    display: block;
+    margin: auto;
+    padding: 25%;
+}
+
+
+/*##### HOME PAGE MENU #####*/
+
+.home-menu-item{
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-align: center;
+    border: 5px solid black;
+
+    display: block;
+    margin: auto;
+    margin-bottom: 10px;
+    width:80%;
+}
+
+/*########## MEALS PAGE ##########*/
+
+#meals{
+    padding-top: 50px;
+}
+
+/*##### MEALS PAGE MENU #####*/
+
+.meals-list a{
+    text-decoration: none;
+}
+
+.meals-list-item{
+    border: 5px solid #1a1a1a;
+    margin: 10px;
+}
+
+.meals-list-item h1{
+    font-weight: bold;
+    font-size: 20px;
+    color: #1a1a1a;
+    padding: 10px;
+}
+
+.meals-list-item i{
+    float: right;
+    color: #1a1a1a;
+    padding: 10px;
+}
+
+.meals-list-item p{
+    font-size: 15px;
+    font-style: italic;
+    color: #dab3b3;
+    margin-top: -7px;
+    padding-left: 10px;
+}
+
+/*########## HEADER ##########*/
+
+.header{
+    background-color: rgb(160, 96, 13);
+
+    color: white;
+    width: 100%;
+    overflow: hidden;
+    text-align: center;
+    top: 0;
+    height: auto;
+}
+
+.header i{
+    float: left;
+    padding: 17px 0px 0px 20px;
+    color: white;
+}
+
+.header img{ 
+    width: 150px;
+    padding-top: 14px;
+    padding-right: 20px;
+}
+
+/*########## BUTTON ##########*/
+
+a.button {
+    background-color: rgb(160, 96, 13);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+a.button:hover {
+    background-color: rgb(255, 149, 11);
+}
